@@ -27,7 +27,7 @@ def fn_opciones_juego():
 def fn_reglas_juego(opcion_pc, opcion_usr, win_pc, win_usr):
     # Condición if para el desarrollo del juego
     if opcion_pc == opcion_usr:
-        print('El computador a escogido', opcion_pc,' y tú has escogido', opcion_usr, '\nPor lo tanto, hay un Empate!!')
+        print('El computador ha escogido', opcion_pc,' y tú has escogido', opcion_usr, '\nPor lo tanto, hay un Empate!!')
     elif opcion_pc == 'piedra':
         if opcion_usr == 'papel':
             print('El computador escogió',opcion_pc,'y tú has escogido',opcion_usr,'\nPor lo tanto, has ganado')

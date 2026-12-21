@@ -19,21 +19,21 @@ while opcion_usr not in opciones:
 
 # Condición if para el desarrollo del juego
 if opcion_pc == opcion_usr:
-    print('El computado a escogido', opcion_pc,' y tu has escogido', opcion_usr, 'por lo tanto hay un Empate')
+    print('El computador ha escogido', opcion_pc,' y tú has escogido', opcion_usr, 'por lo tanto hay un Empate')
 elif opcion_pc == 'piedra':
     if opcion_usr == 'papel':
-        print('El computador escogió',opcion_pc,'y tu has escogido',opcion_usr,'. Por lo tanto. Has ganado')
+        print('El computador escogió',opcion_pc,'y tú has escogido',opcion_usr,'. Por lo tanto, has ganado')
     else:
-        print('El computador escogió',opcion_pc,'y tu has escogido',opcion_usr,'. Por lo tanto. Has perdido')
+        print('El computador escogió',opcion_pc,'y tú has escogido',opcion_usr,'. Por lo tanto, has perdido')
 elif opcion_pc == 'papel':
     if opcion_usr == 'tijera':
-        print('El computador escogió',opcion_pc,'y tu has escogido',opcion_usr,'. Por lo tanto. Has ganado')
+        print('El computador escogió',opcion_pc,'y tú has escogido',opcion_usr,'. Por lo tanto, has ganado')
     else:
-        print('El computador escogió',opcion_pc,'y tu has escogido',opcion_usr,'. Por lo tanto. Has perdido')
+        print('El computador escogió',opcion_pc,'y tú has escogido',opcion_usr,'. Por lo tanto, has perdido')
 else:
     if opcion_usr == 'piedra':
-        print('El computador escogió',opcion_pc,'y tu has escogido',opcion_usr,'. Por lo tanto. Has ganado')
+        print('El computador escogió',opcion_pc,'y tú has escogido',opcion_usr,'. Por lo tanto, has ganado')
     else:
-        print('El computador escogió',opcion_pc,'y tu has escogido',opcion_usr,'. Por lo tanto. Has perdido')
+        print('El computador escogió',opcion_pc,'y tú has escogido',opcion_usr,'. Por lo tanto, has perdido')
 
 
