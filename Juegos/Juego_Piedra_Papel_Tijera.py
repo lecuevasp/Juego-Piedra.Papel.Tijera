@@ -1,4 +1,4 @@
-# Libraria
+# Bibliotecas
 import random
 
 # Opciones del juego

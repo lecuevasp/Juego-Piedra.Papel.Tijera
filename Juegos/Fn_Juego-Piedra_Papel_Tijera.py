@@ -1,4 +1,4 @@
-# Librerías
+# Bibliotecas
 import random
 
 
